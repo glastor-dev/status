@@ -12,7 +12,7 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "hono": "^4.7.0"
+    "hono": "^5.0.1"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20250214.0",
